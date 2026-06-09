@@ -1,11 +1,24 @@
 import 'package:flutter/material.dart';
-import 'screens/pantalla2_fase4.dart'; //AQUI DEBEMOS CAMBIAR EL NOMBRE DE NUESTRO ARCHIVO
+import 'package:practica2_flutter/screens/main_screen.dart';
 
 void main() {
-  runApp(
-    const MaterialApp(
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: Pantalla2Fase4(),  //DE IGUAL FORMA AQUI 
-    ),
-  );
+      title: "Widgets APP",
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: Colors.blue,
+        ),
+      ),
+      home: const MainScreen(),
+    );
+  }
 }
